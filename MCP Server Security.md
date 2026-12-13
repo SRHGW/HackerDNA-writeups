@@ -1,6 +1,6 @@
 # Compte rendu : MCP Server Security (CVE-2026-44336)
 
-Plateforme : HackerDNA (https://hackerdna.com/labs/mcp-server-security)
+Plateforme : HackerDNA ([https://hackerdna.com/labs/mcp-server-security](https://hackerdna.com/fr/labs/mcp-server-security-ai-agent-hacking))
 Auteur : SRH
 Difficulté : Moyen
 Tags : MCP, PraisonAI, Path Traversal, Python .pth, RCE, CVE-2026-44336, JSON-RPC
