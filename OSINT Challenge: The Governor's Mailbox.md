@@ -1,7 +1,8 @@
 # La messagerie de la gouverneure — HackerDNA
 
 **Auteur :** SRHGW
-**Plateforme :** HackerDNA
+**Plateforme :** HackerDNA ([https://hackerdna.com/labs/osint-challenge-the-governors-mailbox/](https://hackerdna.com/labs/osint-challenge-the-governors-mailbox
+))
 **Difficulté :** Facile
 **Catégorie :** OSINT / Authentification
 **Date :** 2026
